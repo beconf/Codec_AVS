@@ -13,6 +13,9 @@
 [版本信息] (https://github.com/androidx/media.git)
 分支tag: 1.8.0
 
+ffmpeg video patch:
+https://github.com/androidx/media/pull/1591
+
 # uavs3d
 
 [版本信息] (https://github.com/uavs3/uavs3d.git)
